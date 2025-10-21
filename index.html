@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Морской бой ⚓</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>⚓ Морской бой ⚓</h1>
+
+  <div id="menu">
+    <h2>Выбери режим игры:</h2>
+    <button id="solo">Играть с ботом 🤖</button>
+    <button id="duo">Играть с другом 👥</button>
+  </div>
+
+  <div id="game" style="display:none;">
+    <h2 id="status">Расставь свои корабли</h2>
+
+    <div class="boards">
+      <div>
+        <h3 id="player-title">Игрок 1</h3>
+        <div id="player-board" class="board"></div>
+      </div>
+
+      <div>
+        <h3 id="enemy-title">Игрок 2 / Бот</h3>
+        <div id="enemy-board" class="board"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="game-info">
+  <h2>📘 Как играть в «Морской бой»</h2>
+  <p>
+    Твоя цель — потопить все корабли противника раньше, чем он потопит твои!
+    Расставь свои корабли на поле, затем стреляй по координатам врага.
+  </p>
+
+  <h3>🎯 Правила:</h3>
+  <ul>
+    <li>Игроки ходят по очереди.</li>
+    <li>Если ты попал по кораблю — ходишь снова.</li>
+    <li>Если промах — ход переходит к противнику.</li>
+    <li>Побеждает тот, кто первым уничтожит все корабли врага.</li>
+  </ul>
+
+  <h3>🎨 Значения цветов клеток:</h3>
+  <div class="color-info">
+    <div class="color-sample miss"></div><span>🔴 Красный — Мимо</span>
+  </div>
+  <div class="color-info">
+    <div class="color-sample hit"></div><span>🟡 Жёлтый — Попадание</span>
+  </div>
+  <div class="color-info">
+    <div class="color-sample sunk"></div><span>🟢 Зелёный — Корабль потоплен</span>
+  </div>
+</div>
+ <footer class="footer">
+      <small>  @ 2025.Морской Бой.Все права незащищены.  </small>
+    </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

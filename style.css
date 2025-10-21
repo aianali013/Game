@@ -1,0 +1,121 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  background:  #121974;
+  color: white;
+  margin: 0;
+  padding: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+.boards {
+  display:flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 30px);
+  grid-template-rows: repeat(10, 30px);
+  gap: 3px;
+  justify-self: center;
+}
+
+.cell {
+  width: 35px;
+  height: 35px;
+  background-color: #38bdf8;
+  border: 1px solid #0ea5e9;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-radius: 5px;
+}
+
+.cell:hover {
+  background-color: #7dd3fc;
+}
+
+.ship {
+  background-color: #dde31e;
+}
+
+.hit {
+  background-color: rgb(28, 204, 43);
+}
+
+.miss {
+  background-color: rgb(211, 35, 35);
+}
+.hidden{
+  background-color: #38bdf8 !important;
+}
+.footer{ color:var(--muted); text-align:center; margin-top:14px }
+
+
+/* 📘 Инструкция к игре */
+#game-info {
+  max-width: 700px;
+  margin: 30px auto;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px;
+  color: white;
+  backdrop-filter: blur(6px);
+  line-height: 1.5;
+}
+
+#game-info h2, #game-info h3 {
+  text-align: center;
+  color: #4bbcff;
+}
+
+#game-info ul {
+  margin-left: 25px;
+}
+
+.color-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 5px 0;
+}
+
+.color-sample {
+  width: 25px;
+  height: 25px;
+  border-radius: 5px;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+/* Цветовые примеры */
+.color-sample.miss {
+  background: #ff4b4b;
+}
+.color-sample.hit {
+  background: #ffd84b;
+}
+.color-sample.sunk {
+  background: #4bff5f;
+}
+
+
+  
+
